@@ -31,7 +31,7 @@
   --bg: #1a1a1a;
   --bg-elev: #232323;
   --text: #f5f3ee;
-  --text-muted: #a8a29b;
+  --text-muted: #bdb8b1;
   --border: rgba(255, 255, 255, 0.12);
   --pill-bg: rgba(255, 255, 255, 0.08);
   /* Base coral already clears 4.5:1 against the dark background. */
@@ -43,7 +43,7 @@
     --bg: #1a1a1a;
     --bg-elev: #232323;
     --text: #f5f3ee;
-    --text-muted: #a8a29b;
+    --text-muted: #bdb8b1;
     --border: rgba(255, 255, 255, 0.12);
     --pill-bg: rgba(255, 255, 255, 0.08);
     --coral-text: var(--coral);
@@ -77,6 +77,15 @@ h1, h2, h3 {
 
 a {
   color: inherit;
+}
+
+/* One visible keyboard focus ring for every link and control. */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--coral-text);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .wrap {

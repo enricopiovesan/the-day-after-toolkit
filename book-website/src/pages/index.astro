@@ -197,6 +197,9 @@ const heroTiming = `
         <span class="tick tick--end" aria-hidden="true" />
       </h2>
       <AudienceGrid />
+      <p class="audience-cta">
+        <a class="btn btn--coral" href={withBase("/excerpt/")}>Read the free excerpt</a>
+      </p>
     </div>
   </section>
 
@@ -487,12 +490,17 @@ const heroTiming = `
 
   .audience-heading {
     text-align: center;
-    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-size: clamp(2rem, 5vw, 3.75rem);
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 1rem;
     margin-bottom: 2.5rem;
+  }
+
+  .audience-cta {
+    margin: 3rem 0 0;
+    text-align: center;
   }
 
   .tick {
