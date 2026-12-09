@@ -95,7 +95,7 @@ const contactLinks = [
   }
 
   .footer-inner {
-    max-width: min(100% - 3.5rem, var(--content-width-wide));
+    max-width: min(100% - 3rem, calc(var(--content-width-wide) - 3rem));
     margin: 0 auto;
   }
 
@@ -125,7 +125,7 @@ const contactLinks = [
     font-family: var(--font-heading);
     font-size: 2.2rem;
     font-weight: 800;
-    color: var(--coral-text);
+    color: var(--coral);
     line-height: 1;
   }
 
@@ -149,7 +149,7 @@ const contactLinks = [
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: rgba(32, 16, 8, 0.6);
+    color: rgba(32, 16, 8, 0.88);
   }
 
   .footer-book-title {
@@ -165,7 +165,7 @@ const contactLinks = [
     max-width: 30rem;
     font-size: 1rem;
     line-height: 1.6;
-    color: rgba(32, 16, 8, 0.72);
+    color: rgba(32, 16, 8, 0.92);
   }
 
   .footer-book-actions {
@@ -187,13 +187,17 @@ const contactLinks = [
   }
 
   .footer-book-link {
-    color: rgba(32, 16, 8, 0.72);
+    color: rgba(32, 16, 8, 0.92);
     font-size: 0.9rem;
     text-decoration: underline;
   }
 
   .footer-book-link:hover {
     color: #201008;
+  }
+
+  .footer-band a:focus-visible {
+    outline-color: #201008;
   }
 
   .footer-divider {
@@ -241,7 +245,7 @@ const contactLinks = [
     margin: 0 0 0.5rem;
     font-size: 0.75rem;
     font-weight: 600;
-    color: rgba(32, 16, 8, 0.6);
+    color: rgba(32, 16, 8, 0.88);
   }
 
   .footer-links {
@@ -250,7 +254,7 @@ const contactLinks = [
   }
 
   .footer-links a {
-    color: rgba(32, 16, 8, 0.75);
+    color: rgba(32, 16, 8, 0.92);
     font-size: 0.85rem;
     text-decoration: none;
   }
@@ -283,7 +287,7 @@ const contactLinks = [
   }
 
   .footer-contact-nav a {
-    color: rgba(32, 16, 8, 0.72);
+    color: rgba(32, 16, 8, 0.92);
     font-size: 0.9rem;
     text-decoration: none;
   }
